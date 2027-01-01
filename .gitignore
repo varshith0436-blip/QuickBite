@@ -1,0 +1,12 @@
+# Environment files can contain local credentials.
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env.local
+node_modules/
+**/node_modules/
+frontend/dist/
+coverage/
+npm-debug.log*
+.DS_Store
